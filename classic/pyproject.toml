@@ -45,7 +45,7 @@ trafilatura = "^2.0"
 # LLM providers
 anthropic = "^0.45.0"
 groq = "^0.8.0"
-litellm = "^1.17.9"
+litellm = ">=1.17.9,<1.82.7"
 openai = "^1.50.0"
 tiktoken = ">=0.7.0,<1.0.0"
 
@@ -57,7 +57,7 @@ python-multipart = "^0.0.7"
 
 # Data processing
 charset-normalizer = "^3.1.0"
-demjson3 = "^3.0.0"
+demjson3 = "^0.0.0"
 jsonschema = "*"
 orjson = "^3.8.10"
 pydantic = "^2.7.2"
@@ -152,7 +152,7 @@ datasets = "^2.14"
 huggingface-hub = "^0.20"
 # SWE-bench evaluation (optional - requires Docker)
 # swebench = "^2.0"  # Install separately if needed
-# Modal for cloud evaluation (optional)
+# Modal for cloud evaluation (optional - requires Docker)
 # modal = "^0.70"  # Install separately if needed
 
 
